@@ -1,6 +1,6 @@
-﻿# 🎄 TryHackMe: Advent of Cyber 2026
+﻿# 🎄 TryHackMe Advent of Cyber 2026 (THM AoC 2026) — Answers & Walkthroughs
 
-Daily write-ups, methodology notes, and key takeaways for TryHackMe's **Advent of Cyber 2026**.
+Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step walkthroughs, key cybersecurity concepts, and flags for all 24 days.
 
 ## 📅 Progress Tracker
 
@@ -16,3 +16,6 @@ Daily write-ups, methodology notes, and key takeaways for TryHackMe's **Advent o
 | **Day 08** | Dec 08, 2026 | Behind Every Door | Directory Brute-Forcing (Gobuster) | [Read Write-up](./Day-08/README.md) |
 | **Day 09** | Dec 09, 2026 | Next Door Neighbour | IDOR / Broken Access Control | [Read Write-up](./Day-09/README.md) |
 | **Day 10** | Dec 10, 2026 | Let Myself In | SQL Injection & Parameterized Queries | [Read Write-up](./Day-10/README.md) |
+| **Day 11** | Dec 11, 2026 | Say the Magic Words | LLM Prompt Injection | [Read Write-up](./Day-11/README.md) |
+| **Day 12** | Dec 12, 2026 | Last Cookie Standing | Race Conditions & Concurrency | [Read Write-up](./Day-12/README.md) |
+| **Day 13** | Dec 13, 2026 | Neighbourhood Watch | SIEM Triage & Log Analysis | [Read Write-up](./Day-13/README.md) |

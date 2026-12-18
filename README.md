@@ -19,3 +19,8 @@ Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step
 | **Day 11** | Dec 11, 2026 | Say the Magic Words | LLM Prompt Injection | [Read Write-up](./Day-11/README.md) |
 | **Day 12** | Dec 12, 2026 | Last Cookie Standing | Race Conditions & Concurrency | [Read Write-up](./Day-12/README.md) |
 | **Day 13** | Dec 13, 2026 | Neighbourhood Watch | SIEM Triage & Log Analysis | [Read Write-up](./Day-13/README.md) |
+| **Day 14** | Dec 14, 2026 | The Pickpocket | Malware Basics & Info Stealers | [Read Write-up](./Day-14/README.md) |
+| **Day 15** | Dec 15, 2026 | Who Turned Out the Lights? | Wireshark & PCAP Analysis | [Read Write-up](./Day-15/README.md) |
+| **Day 16** | Dec 16, 2026 | Footprints in the Snow | Linux Forensics & Brute-Force Logs | [Read Write-up](./Day-16/README.md) |
+| **Day 17** | Dec 17, 2026 | Unwrap the Evidence | Magic Bytes, EXIF & Steganography | [Read Write-up](./Day-17/README.md) |
+| **Day 18** | Dec 18, 2026 | Homemade | Windows LOLBAS, Sysmon & Persistence | [Read Write-up](./Day-18/README.md) |

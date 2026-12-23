@@ -25,6 +25,7 @@ Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step
 | **Day 17** | Dec 17, 2026 | Unwrap the Evidence | Magic Bytes, EXIF & Steganography | [Read Write-up](./Day-17/README.md) |
 | **Day 18** | Dec 18, 2026 | Homemade | Windows LOLBAS, Sysmon & Persistence | [Read Write-up](./Day-18/README.md) |
 | **Day 19** | Dec 19, 2026 | Battle Plan | Pentest Scoping & Rules of Engagement | [Read Write-up](./Day-19/README.md) |
-| **Day 20** | Dec 20, 2026 | Casing the Joint | Nmap Scanning & Banner Grabbing | [Read Write-up](./Day-20/README.md) |
-| **Day 21** | Dec 21, 2026 | Top of the Stairs | Port Knocking & sudo PrivEsc (CVE-2025-32463) | [Read Write-up](./Day-21/README.md) |
+| **Day 20** | Dec 20, 2026 | Casing the Joint | Nmap Scanning, Banners & Port Knocking | [Read Write-up](./Day-20/README.md) |
+| **Day 21** | Dec 21, 2026 | Top of the Stairs | Linux PrivEsc (`sudo` / CVE-2025-32463) | [Read Write-up](./Day-21/README.md) |
 | **Day 22** | Dec 22, 2026 | Booby-Trapped Invite | Indirect Prompt Injection | [Read Write-up](./Day-22/README.md) |
+| **Day 23** | Dec 23, 2026 | Day 23 | AWS IAM & Cloud Privilege Escalation | [Read Write-up](./Day-23/README.md) |

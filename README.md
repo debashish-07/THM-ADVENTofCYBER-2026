@@ -30,3 +30,9 @@ Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step
 | **Day 22** | Dec 22, 2026 | Booby-Trapped Invite | Indirect Prompt Injection | [Read Write-up](./Day-22/README.md) |
 | **Day 23** | Dec 23, 2026 | Day 23 | AWS IAM & Cloud Privilege Escalation | [Read Write-up](./Day-23/README.md) |
 | **Day 24** | Dec 24, 2026 | Finale — Defeat Techo & Save Wareville | AoC 2026 Final Challenge | [Read Write-up](./Day-24/README.md) |
+
+---
+
+## 🎄 Season's Greetings
+
+Happy hacking! Have a great year ahead — **Merry Christmas and a Happy New Year** to everyone. May you all succeed in whatever you're looking for and working toward. 🚀

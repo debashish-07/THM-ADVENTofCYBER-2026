@@ -1,6 +1,6 @@
 ﻿# 🎄 TryHackMe Advent of Cyber 2026 (THM AoC 2026) — Answers & Walkthroughs
 
-Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step walkthroughs, key cybersecurity concepts, and flags for all 24 days.
+Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step walkthroughs, key cybersecurity concepts, and flags for all 24 days (**24/24 Complete**).
 
 ## 📅 Progress Tracker
 
@@ -29,3 +29,4 @@ Complete **TryHackMe Advent of Cyber 2026 (THM AoC 2026) answers**, step-by-step
 | **Day 21** | Dec 21, 2026 | Top of the Stairs | Linux PrivEsc (`sudo` / CVE-2025-32463) | [Read Write-up](./Day-21/README.md) |
 | **Day 22** | Dec 22, 2026 | Booby-Trapped Invite | Indirect Prompt Injection | [Read Write-up](./Day-22/README.md) |
 | **Day 23** | Dec 23, 2026 | Day 23 | AWS IAM & Cloud Privilege Escalation | [Read Write-up](./Day-23/README.md) |
+| **Day 24** | Dec 24, 2026 | Finale — Defeat Techo & Save Wareville | AoC 2026 Final Challenge | [Read Write-up](./Day-24/README.md) |
